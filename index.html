@@ -2,149 +2,201 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="TRACE Yazılım - Dijital dünyada yenilikçi yazılım çözümleri.">
-    <title>TRACE | Yazılım ve Teknoloji</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TRACE Yazılım - Hayalden gerçeğe, geleceğin teknolojilerini geliştiriyoruz.">
+  <title>TRACE | Hayalden Gerçeğe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-    <nav class="navbar">
-        <a href="#home" class="logo">
-            <img src="assets/trace-logo.png" alt="TRACE Logo">
-        </a>
-
-        <div class="nav-links" id="navLinks">
-            <a href="#home">Ana Sayfa</a>
-            <a href="#about">Hakkımızda</a>
-            <a href="#services">Hizmetlerimiz</a>
-            <a href="#contact">İletişim</a>
-        </div>
-
-        <a href="#contact" class="nav-button">Bizimle İletişime Geç</a>
-
-        <button class="menu-toggle" id="menuToggle"
-        aria-label="Menüyü aç">☰</button>
-    </nav>
+<header class="header">
+  <a href="#home" class="logo">TRACE<span>.</span></a>
+  <button class="menu-toggle" aria-label="Menüyü aç">☰</button>
+  <nav class="nav">
+    <a href="#home">Ana Sayfa</a>
+    <a href="#about">Hakkımızda</a>
+    <a href="#services">Hizmetler</a>
+    <a href="#projects">Projeler</a>
+    <a href="#vision">Vizyonumuz</a>
+    <a href="#contact" class="nav-button">İletişim ↗</a>
+  </nav>
 </header>
 
 <main>
-
 <section class="hero" id="home">
-    <div class="hero-content">
-        <span class="eyebrow">YAZILIMDA YENİ BİR BAKIŞ AÇISI</span>
-
-        <h1>
-            Fikirlerinizi<br>
-            <span>Geleceğe</span> Taşıyoruz.
-        </h1>
-
-        <p>
-            Teknoloji, tasarım ve yaratıcılığı bir araya getirerek
-            dijital dünyada size özel çözümler üretiyoruz.
-        </p>
-
-        <div class="hero-buttons">
-            <a href="#services" class="primary-button">Hizmetlerimizi Keşfet</a>
-            <a href="#about" class="secondary-button">Bizi Tanıyın →</a>
-        </div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <span class="eyebrow"><span class="pulse"></span> GELECEĞİ BUGÜNDEN TASARLIYORUZ</span>
+    <h1>FİKİRLERİ<br>GERÇEĞE<br><span>DÖNÜŞTÜR.</span></h1>
+    <p>Teknolojiyle sınırları kaldırıyor, yenilikçi yazılım çözümleriyle geleceğe iz bırakıyoruz.</p>
+    <div class="hero-actions">
+      <a href="#services" class="btn btn-red">Neler Yapıyoruz? ↗</a>
+      <a href="#about" class="btn btn-outline">Bizi Tanıyın</a>
     </div>
-
-    <div class="hero-visual">
-        <div class="visual-card">
-            <span>TRACE</span>
-            <div class="visual-line"></div>
-            <h2>Think.<br>Create.<br>Develop.</h2>
-            <div class="visual-footer">SOFTWARE & TECHNOLOGY</div>
-        </div>
-    </div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+    <div class="orbit orbit-three"></div>
+    <div class="art-core">T<span>.</span></div>
+    <div class="art-label label-one">INNOVATION / 01</div>
+    <div class="art-label label-two">FUTURE / 2026</div>
+    <div class="art-cross">✳</div>
+  </div>
+  <div class="hero-bottom">
+    <span>HAYALDEN GERÇEĞE.</span>
+    <span>SCROLL TO EXPLORE ↓</span>
+  </div>
 </section>
 
-<section class="about section" id="about">
-    <div class="section-label">01 / HAKKIMIZDA</div>
-
-    <div class="about-content">
-        <h2>Teknolojiyi yalnızca takip etmiyor,<br>
-        <span>geleceği tasarlıyoruz.</span></h2>
-
-        <p>
-            TRACE Yazılım olarak fikirleri dijital çözümlere
-            dönüştürmeyi hedefliyoruz. Yenilikçi bakış açımız,
-            üretkenliğimiz ve teknolojiye olan tutkumuzla
-            dijital dünyada değer oluşturuyoruz.
-        </p>
-    </div>
+<section class="intro section-pad" id="about">
+  <div class="section-tag">01 / HAKKIMIZDA</div>
+  <div class="intro-content reveal">
+    <h2>Her büyük değişim<br>bir <span>fikirle</span> başlar.</h2>
+    <p>TRACE, fikirleri teknolojiyle buluşturarak dijital dünyada anlamlı çözümler üretme hedefiyle yola çıktı. Bizim için yazılım yalnızca kodlardan ibaret değil; hayalleri gerçeğe dönüştüren bir araç.</p>
+    <a href="#vision" class="text-link">Hikâyemizi keşfet ↗</a>
+  </div>
+  <div class="intro-mark">T.</div>
 </section>
 
-<section class="services section" id="services">
-    <div class="section-label">02 / HİZMETLERİMİZ</div>
-
-    <h2>Dijital dünyada<br>ihtiyacınız olan çözümler.</h2>
-
-    <div class="service-grid">
-
-        <article class="service-card">
-            <span>01</span>
-            <h3>Web Tasarım</h3>
-            <p>Modern, kullanıcı dostu ve özgün web siteleri.</p>
-        </article>
-
-        <article class="service-card">
-            <span>02</span>
-            <h3>Yazılım Geliştirme</h3>
-            <p>İhtiyaçlara yönelik işlevsel dijital çözümler.</p>
-        </article>
-
-        <article class="service-card">
-            <span>03</span>
-            <h3>UI / UX Tasarım</h3>
-            <p>Kullanıcı deneyimini ön planda tutan arayüzler.</p>
-        </article>
-
-        <article class="service-card">
-            <span>04</span>
-            <h3>Dijital Çözümler</h3>
-            <p>Markaların dijital gelişimine yönelik yaratıcı projeler.</p>
-        </article>
-
-    </div>
+<section class="stats">
+  <div class="stat"><strong>01</strong><span>Yenilikçi düşünce</span></div>
+  <div class="stat"><strong>∞</strong><span>Sınırsız fikir</span></div>
+  <div class="stat"><strong>100%</strong><span>Gelecek odaklı</span></div>
+  <div class="stat"><strong>TRACE</strong><span>İz bırakma hedefi</span></div>
 </section>
 
-<section class="contact section" id="contact">
-    <div class="section-label">03 / İLETİŞİM</div>
+<section class="services section-pad" id="services">
+  <div class="section-heading reveal">
+    <div class="section-tag">02 / HİZMETLERİMİZ</div>
+    <h2>Teknolojiyi<br><span>yeniden şekillendir.</span></h2>
+    <p>İhtiyaçlara özel, modern ve işlevsel dijital çözümler geliştiriyoruz.</p>
+  </div>
+  <div class="service-grid">
+    <article class="service-card reveal">
+      <span class="card-number">01</span>
+      <div class="service-icon">⌘</div>
+      <h3>Web Geliştirme</h3>
+      <p>Modern tasarım ve güçlü altyapıyla dijital dünyadaki varlığınızı oluşturuyoruz.</p>
+      <span class="card-arrow">↗</span>
+    </article>
+    <article class="service-card reveal">
+      <span class="card-number">02</span>
+      <div class="service-icon">▣</div>
+      <h3>Mobil Uygulamalar</h3>
+      <p>Kullanıcı deneyimini merkeze alan yenilikçi mobil uygulamalar tasarlıyoruz.</p>
+      <span class="card-arrow">↗</span>
+    </article>
+    <article class="service-card reveal">
+      <span class="card-number">03</span>
+      <div class="service-icon">⌬</div>
+      <h3>Yazılım Çözümleri</h3>
+      <p>Problemlere özel, verimli ve sürdürülebilir yazılım sistemleri geliştiriyoruz.</p>
+      <span class="card-arrow">↗</span>
+    </article>
+    <article class="service-card reveal">
+      <span class="card-number">04</span>
+      <div class="service-icon">✳</div>
+      <h3>Dijital Tasarım</h3>
+      <p>Markaların dijital kimliğini güçlendiren özgün tasarım deneyimleri oluşturuyoruz.</p>
+      <span class="card-arrow">↗</span>
+    </article>
+  </div>
+</section>
 
-    <h2>Bir fikriniz mi var?<br>
-    <span>Birlikte gerçekleştirelim.</span></h2>
+<section class="statement">
+  <div class="statement-shape"></div>
+  <div class="section-tag">03 / YAKLAŞIMIMIZ</div>
+  <h2>Biz sadece<br>bugünü değil,<br><span>yarını kodluyoruz.</span></h2>
+  <p>Her satır kodda yeni bir ihtimal, her projede yeni bir başlangıç.</p>
+</section>
 
-    <p>Projeleriniz ve iş birlikleri için bizimle iletişime geçin.</p>
+<section class="projects section-pad" id="projects">
+  <div class="section-heading reveal">
+    <div class="section-tag">04 / PROJELERİMİZ</div>
+    <h2>Fikirden ürüne,<br><span>iz bırakan işler.</span></h2>
+  </div>
+  <div class="project-grid">
+    <article class="project-card project-large reveal">
+      <div class="project-visual visual-one">
+        <div class="visual-window"><span></span><span></span><span></span><b>TRACE_</b><i>01</i></div>
+      </div>
+      <div class="project-info">
+        <span>01 / WEB EXPERIENCE</span>
+        <h3>Dijital deneyimin yeni yüzü.</h3>
+        <p>Modern web teknolojileriyle geliştirilen deneyimler.</p>
+      </div>
+    </article>
+    <article class="project-card reveal">
+      <div class="project-visual visual-two">
+        <div class="visual-circle">T.</div>
+        <span>CREATE<br>THE FUTURE</span>
+      </div>
+      <div class="project-info">
+        <span>02 / DIGITAL DESIGN</span>
+        <h3>Geleceğe iz bırak.</h3>
+        <p>Özgün dijital kimlik ve tasarım yaklaşımı.</p>
+      </div>
+    </article>
+  </div>
+  <p class="project-note">Yeni projelerimiz üzerinde çalışıyoruz. Çok yakında.</p>
+</section>
+
+<section class="vision section-pad" id="vision">
+  <div class="section-tag">05 / VİZYONUMUZ</div>
+  <div class="vision-content reveal">
+    <span class="vision-symbol">✳</span>
+    <h2>Bir iz bırakmak<br>için buradayız.</h2>
+    <p>TRACE olarak hedefimiz; teknoloji üreten, geliştiren ve geleceğe yön veren bir marka olmak. Küçük bir fikirden büyük bir teknoloji ekosistemine uzanan yolculuğumuzun henüz başındayız.</p>
+    <a href="#contact" class="btn btn-red">Bu yolculuğa katıl ↗</a>
+  </div>
+</section>
+
+<section class="contact section-pad" id="contact">
+  <div class="section-tag">06 / İLETİŞİM</div>
+  <div class="contact-content reveal">
+    <h2>Bir fikrin mi var?<br><span>Konuşalım.</span></h2>
+    <p>Yeni fikirler, projeler ve iş birlikleri için bizimle iletişime geç.</p>
 
     <div class="contact-list">
-        <a href="tel:05333543233">
-            <span>Telefon</span>
-            0533 354 32 33
-        </a>
+      <a href="mailto:traceyazilim@gmail.com" class="contact-item">
+        <span class="contact-icon">✉</span>
+        <span class="contact-detail">
+          <small>E-POSTA</small>
+          <strong>traceyazilim@gmail.com</strong>
+        </span>
+        <b>↗</b>
+      </a>
 
-        <a href="mailto:traceyazilim@gmail.com">
-            <span>E-posta</span>
-            traceyazilim@gmail.com
-        </a>
+      <a href="https://www.instagram.com/traceyazilim/" target="_blank" rel="noopener noreferrer" class="contact-item">
+        <span class="contact-icon">◎</span>
+        <span class="contact-detail">
+          <small>INSTAGRAM</small>
+          <strong>@traceyazilim</strong>
+        </span>
+        <b>↗</b>
+      </a>
 
-        <a href="https://instagram.com/traceyazilim" target="_blank">
-            <span>Instagram</span>
-            @traceyazilim
-        </a>
+      <div class="contact-item">
+        <span class="contact-icon">☎</span>
+        <span class="contact-detail">
+          <small>TELEFON</small>
+          <strong>Telefon numarası eklenecek</strong>
+        </span>
+      </div>
     </div>
+  </div>
 </section>
-
 </main>
 
-<footer>
-    <div class="footer-logo">TRACE.</div>
-    <p>© 2026 TRACE Yazılım. Tüm hakları saklıdır.</p>
-    <a href="#home">Yukarı Çık ↑</a>
+<footer class="footer">
+  <a href="#home" class="logo">TRACE<span>.</span></a>
+  <p>Hayalden gerçeğe.</p>
+  <span>© <span id="year"></span> TRACE Yazılım. Tüm hakları saklıdır.</span>
 </footer>
 
 <script src="script.js"></script>
