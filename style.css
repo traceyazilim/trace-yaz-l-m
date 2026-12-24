@@ -152,7 +152,7 @@ button { font: inherit; }
 .hero h1 {
   font-family: var(--display);
   font-size: clamp(65px, 9vw, 120px);
-  line-height: 1.08;
+  line-height: 1.2;
   letter-spacing: -4px;
 }
 
